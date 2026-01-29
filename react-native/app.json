@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Meal App",
+    "slug": "meal-app-rn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./src/assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A4D4D"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mealapp.rn",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs camera access to take pictures of your fridge",
+        "NSPhotoLibraryUsageDescription": "This app needs photo library access to select fridge images"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/adaptive-icon.png",
+        "backgroundColor": "#1A4D4D"
+      },
+      "package": "com.mealapp.rn",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to take pictures of your fridge."
+        }
+      ]
+    ]
+  }
+}
